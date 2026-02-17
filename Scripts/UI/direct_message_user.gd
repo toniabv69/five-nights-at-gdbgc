@@ -27,4 +27,4 @@ func _on_button_pressed() -> void:
 func send_message(message_text):
 	get_node("../../../Messages/" + name).\
 	receive_message(username, Utils.transform_current_time_to_timestamp(),\
-	message_text, image_sprite)
+	[message_text], image_sprite)
