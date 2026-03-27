@@ -1,7 +1,8 @@
-[gd_scene load_steps=4 format=3 uid="uid://cpyngji5xu0ad"]
+[gd_scene load_steps=5 format=3 uid="uid://cpyngji5xu0ad"]
 
 [ext_resource type="Script" uid="uid://8nbe8xp0bckl" path="res://Scripts/UI/message.gd" id="1_k4x3e"]
 [ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="2_w4fy3"]
+[ext_resource type="PackedScene" uid="uid://bn8givlv46dyd" path="res://Scenes/UI/message_options.tscn" id="3_k4x3e"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_mjkqt"]
 
@@ -61,5 +62,12 @@ theme_override_font_sizes/font_size = 20
 text = "3:23 AM"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="MessageOptions" parent="." instance=ExtResource("3_k4x3e")]
+visible = false
+layout_mode = 1
+offset_left = 450.0
+offset_right = -1024.0
+offset_bottom = -85.0
 
 [connection signal="gui_input" from="PanelContainer" to="." method="_on_panel_container_gui_input"]

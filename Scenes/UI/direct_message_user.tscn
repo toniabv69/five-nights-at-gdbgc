@@ -15,25 +15,26 @@ username = null
 [node name="Button" type="Button" parent="."]
 layout_mode = 0
 offset_right = 403.0
-offset_bottom = 88.0
+offset_bottom = 74.0
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="."]
 clip_children = 2
-position = Vector2(49, 44.000004)
-scale = Vector2(60, 60)
+position = Vector2(36, 38)
+scale = Vector2(43.89113, 43.63)
 mesh = SubResource("SphereMesh_82qev")
 
 [node name="Image" type="Sprite2D" parent="MeshInstance2D"]
 position = Vector2(0.012499982, -6.519258e-08)
-scale = Vector2(0.010742186, 0.011328125)
+scale = Vector2(0.009, 0.009)
 texture = ExtResource("1_7c0iq")
 
 [node name="Label" type="Label" parent="."]
 layout_mode = 0
-offset_left = 102.0
-offset_right = 380.0
-offset_bottom = 87.0
-theme_override_font_sizes/font_size = 30
+offset_left = 73.0
+offset_top = -6.0
+offset_right = 351.0
+offset_bottom = 81.0
+theme_override_font_sizes/font_size = 22
 text = "toniabv69"
 vertical_alignment = 1
 

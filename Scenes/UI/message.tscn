@@ -1,8 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://cqeukjpkmgf30"]
+[gd_scene load_steps=6 format=3 uid="uid://cqeukjpkmgf30"]
 
 [ext_resource type="Script" uid="uid://8nbe8xp0bckl" path="res://Scripts/UI/message.gd" id="1_mjkqt"]
 [ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="2_mjkqt"]
 [ext_resource type="Texture2D" uid="uid://oduoc7f6clob" path="res://Assets/Textures/heart.png" id="3_mq301"]
+[ext_resource type="PackedScene" uid="uid://bn8givlv46dyd" path="res://Scenes/UI/message_options.tscn" id="4_787dw"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_mjkqt"]
 
@@ -74,6 +75,14 @@ visible = false
 position = Vector2(1441, 74)
 scale = Vector2(0.05, 0.05)
 texture = ExtResource("3_mq301")
+
+[node name="MessageOptions" parent="." instance=ExtResource("4_787dw")]
+visible = false
+layout_mode = 1
+offset_left = 690.0
+offset_top = 1.0
+offset_right = -784.0
+offset_bottom = -147.0
 
 [connection signal="mouse_entered" from="HeartButton" to="." method="_on_heart_button_mouse_entered"]
 [connection signal="pressed" from="HeartButton" to="." method="_on_heart_button_pressed"]
