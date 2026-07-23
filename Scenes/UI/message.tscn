@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://cqeukjpkmgf30"]
+[gd_scene format=3 uid="uid://cqeukjpkmgf30"]
 
 [ext_resource type="Script" uid="uid://8nbe8xp0bckl" path="res://Scripts/UI/message.gd" id="1_mjkqt"]
 [ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="2_mjkqt"]
@@ -7,7 +7,7 @@
 
 [sub_resource type="SphereMesh" id="SphereMesh_mjkqt"]
 
-[node name="Message" type="Control"]
+[node name="Message" type="Control" unique_id=1109339966]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,29 +19,29 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_mjkqt")
 
-[node name="HeartButton" type="Button" parent="."]
+[node name="HeartButton" type="Button" parent="." unique_id=1585836700]
 layout_mode = 0
 offset_left = 1362.0
 offset_right = 1525.0
 offset_bottom = 148.0
 
-[node name="CopyButton" type="Button" parent="."]
+[node name="CopyButton" type="Button" parent="." unique_id=777998864]
 layout_mode = 0
 offset_right = 1362.0
 offset_bottom = 148.0
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=524356281]
 clip_children = 2
 position = Vector2(49, 44.000004)
 scale = Vector2(60, 60)
 mesh = SubResource("SphereMesh_mjkqt")
 
-[node name="Image" type="Sprite2D" parent="MeshInstance2D"]
+[node name="Image" type="Sprite2D" parent="MeshInstance2D" unique_id=593435061]
 position = Vector2(0.012499982, -6.519258e-08)
 scale = Vector2(0.010742186, 0.011328125)
 texture = ExtResource("2_mjkqt")
 
-[node name="NameLabel" type="Label" parent="."]
+[node name="NameLabel" type="Label" parent="." unique_id=1978022754]
 layout_mode = 0
 offset_left = 102.0
 offset_right = 380.0
@@ -50,7 +50,7 @@ theme_override_font_sizes/font_size = 30
 text = "toniabv69"
 vertical_alignment = 1
 
-[node name="TimeLabel" type="Label" parent="."]
+[node name="TimeLabel" type="Label" parent="." unique_id=1257195180]
 layout_mode = 0
 offset_left = 259.0
 offset_top = 14.0
@@ -61,7 +61,7 @@ text = "3:23 AM"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MessageLabel" type="Label" parent="."]
+[node name="MessageLabel" type="Label" parent="." unique_id=1417603662]
 layout_mode = 0
 offset_left = 102.0
 offset_top = 75.0
@@ -70,13 +70,13 @@ offset_bottom = 141.0
 theme_override_font_sizes/font_size = 28
 text = "ala bala portokala ti si ebahti mangala"
 
-[node name="HeartIcon" type="Sprite2D" parent="."]
+[node name="HeartIcon" type="Sprite2D" parent="." unique_id=1833898677]
 visible = false
 position = Vector2(1441, 74)
 scale = Vector2(0.05, 0.05)
 texture = ExtResource("3_mq301")
 
-[node name="MessageOptions" parent="." instance=ExtResource("4_787dw")]
+[node name="MessageOptions" parent="." unique_id=1334545638 instance=ExtResource("4_787dw")]
 visible = false
 layout_mode = 1
 offset_left = 690.0

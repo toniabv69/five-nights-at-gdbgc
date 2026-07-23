@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://7mc574qr8kav"]
+[gd_scene format=3 uid="uid://7mc574qr8kav"]
 
 [ext_resource type="PackedScene" uid="uid://cmjnqj8o31q3a" path="res://Scenes/UI/direct_message_user.tscn" id="1_5owgn"]
 [ext_resource type="Script" uid="uid://bwcbsvbaxp4kh" path="res://Scripts/UI/discord_ui.gd" id="1_oc8fv"]
@@ -10,11 +10,11 @@
 
 [sub_resource type="SphereMesh" id="SphereMesh_2txpk"]
 
-[node name="DiscordUI" type="CanvasLayer"]
+[node name="DiscordUI" type="CanvasLayer" unique_id=1895978741]
 visible = false
 script = ExtResource("1_oc8fv")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="ColorRect" parent="." unique_id=1224467433]
 z_index = -4
 offset_top = 85.0
 offset_right = 1920.0
@@ -22,14 +22,14 @@ offset_bottom = 1076.0
 mouse_filter = 2
 color = Color(0.04333955, 0.045277648, 0.07061621, 1)
 
-[node name="DirectMessagesButton" type="Button" parent="."]
+[node name="DirectMessagesButton" type="Button" parent="." unique_id=791183754]
 offset_top = 85.0
 offset_right = 960.0
 offset_bottom = 205.0
 theme_override_font_sizes/font_size = 36
 text = "Direct Messages"
 
-[node name="ServerMessagesButton" type="Button" parent="."]
+[node name="ServerMessagesButton" type="Button" parent="." unique_id=1794542618]
 offset_left = 960.0
 offset_top = 85.0
 offset_right = 1920.0
@@ -37,87 +37,87 @@ offset_bottom = 205.0
 theme_override_font_sizes/font_size = 36
 text = "Server Messages"
 
-[node name="DirectMessages" type="Panel" parent="."]
+[node name="DirectMessages" type="Panel" parent="." unique_id=990672076]
 offset_top = 205.0
 offset_right = 1920.0
 offset_bottom = 1080.0
 mouse_filter = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="DirectMessages"]
+[node name="ScrollContainer" type="ScrollContainer" parent="DirectMessages" unique_id=1945506230]
 layout_mode = 0
 offset_top = 8.0
 offset_right = 388.0
 offset_bottom = 747.0
 mouse_filter = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="DirectMessages/ScrollContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="DirectMessages/ScrollContainer" unique_id=198895739]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = 74
 
-[node name="Martin" parent="DirectMessages/ScrollContainer/VBoxContainer" instance=ExtResource("1_5owgn")]
+[node name="Martin" parent="DirectMessages/ScrollContainer/VBoxContainer" unique_id=366717927 instance=ExtResource("1_5owgn")]
 layout_mode = 2
 image_sprite = ExtResource("2_apvxx")
 username = "Martin"
 
-[node name="Toniabv69" parent="DirectMessages/ScrollContainer/VBoxContainer" instance=ExtResource("1_5owgn")]
+[node name="Toniabv69" parent="DirectMessages/ScrollContainer/VBoxContainer" unique_id=1363163083 instance=ExtResource("1_5owgn")]
 layout_mode = 2
 image_sprite = ExtResource("3_0ifol")
 username = "toniabv69"
 
-[node name="Faith" parent="DirectMessages/ScrollContainer/VBoxContainer" instance=ExtResource("1_5owgn")]
+[node name="Faith" parent="DirectMessages/ScrollContainer/VBoxContainer" unique_id=230735815 instance=ExtResource("1_5owgn")]
 layout_mode = 2
 image_sprite = ExtResource("5_1vobr")
 username = "Faith"
 
-[node name="Messages" type="Panel" parent="DirectMessages"]
+[node name="Messages" type="Panel" parent="DirectMessages" unique_id=1773842411]
 layout_mode = 0
 offset_left = 403.0
 offset_right = 1920.0
 offset_bottom = 875.0
 
-[node name="Martin" parent="DirectMessages/Messages" node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
+[node name="Martin" parent="DirectMessages/Messages" unique_id=1393417264 node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
 layout_mode = 1
 offset_right = 0.0
 offset_bottom = 0.0
 user = NodePath("../../ScrollContainer/VBoxContainer/Martin")
 
-[node name="Toniabv69" parent="DirectMessages/Messages" node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
+[node name="Toniabv69" parent="DirectMessages/Messages" unique_id=927383136 node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
 layout_mode = 1
 offset_right = 0.0
 offset_bottom = 0.0
 user = NodePath("../../ScrollContainer/VBoxContainer/Toniabv69")
 
-[node name="Faith" parent="DirectMessages/Messages" node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
+[node name="Faith" parent="DirectMessages/Messages" unique_id=807404284 node_paths=PackedStringArray("user") instance=ExtResource("3_1vobr")]
 layout_mode = 1
 offset_left = 1.0
 offset_right = 1.0
 offset_bottom = -13.0
 user = NodePath("../../ScrollContainer/VBoxContainer/Faith")
 
-[node name="ServerMessages" type="Panel" parent="."]
+[node name="ServerMessages" type="Panel" parent="." unique_id=73768205]
 visible = false
 offset_top = 205.0
 offset_right = 1920.0
 offset_bottom = 1080.0
 
-[node name="ProfilePanel" type="Panel" parent="."]
+[node name="ProfilePanel" type="Panel" parent="." unique_id=643299011]
 offset_top = 951.0
 offset_right = 395.0
 offset_bottom = 1052.0
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="ProfilePanel"]
+[node name="MeshInstance2D" type="MeshInstance2D" parent="ProfilePanel" unique_id=15477496]
 clip_children = 2
 position = Vector2(49, 44.000004)
 scale = Vector2(60, 60)
 mesh = SubResource("SphereMesh_2txpk")
 
-[node name="Image" type="Sprite2D" parent="ProfilePanel/MeshInstance2D"]
+[node name="Image" type="Sprite2D" parent="ProfilePanel/MeshInstance2D" unique_id=1160931382]
 position = Vector2(0.012499982, -6.519258e-08)
 scale = Vector2(0.010742186, 0.011328125)
 texture = ExtResource("6_30opf")
 
-[node name="Label" type="Label" parent="ProfilePanel"]
+[node name="Label" type="Label" parent="ProfilePanel" unique_id=864317529]
 layout_mode = 0
 offset_left = 102.0
 offset_right = 403.0

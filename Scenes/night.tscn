@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://bahganb054t0c"]
+[gd_scene format=3 uid="uid://bahganb054t0c"]
 
 [ext_resource type="PackedScene" uid="uid://c7iimm16s3que" path="res://Assets/ObjectModels/office_walls.glb" id="1_2uhvn"]
 [ext_resource type="Script" uid="uid://41orhoyo52bs" path="res://Scripts/night.gd" id="1_i5a8x"]
@@ -29,10 +29,10 @@
 
 [sub_resource type="Environment" id="Environment_annbh"]
 
-[node name="Night" type="Node3D"]
+[node name="Night" type="Node3D" unique_id=473557040]
 script = ExtResource("1_i5a8x")
 
-[node name="Camera" type="Camera3D" parent="."]
+[node name="Camera" type="Camera3D" parent="." unique_id=972505490]
 unique_name_in_owner = true
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 4.98, 0)
 environment = SubResource("Environment_i5a8x")
@@ -40,12 +40,12 @@ current = true
 fov = 64.6
 script = ExtResource("7_n8f0r")
 
-[node name="PlayerUI" parent="Camera" instance=ExtResource("7_usg6m")]
+[node name="PlayerUI" parent="Camera" unique_id=1010116430 instance=ExtResource("7_usg6m")]
 
-[node name="MonitorUI" parent="Camera" instance=ExtResource("4_hurcf")]
+[node name="MonitorUI" parent="Camera" unique_id=2029268981 instance=ExtResource("4_hurcf")]
 visible = false
 
-[node name="Light" type="OmniLight3D" parent="."]
+[node name="Light" type="OmniLight3D" parent="." unique_id=1648529258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.687339, 0)
 light_energy = 5.0
 light_indirect_energy = 5.0
@@ -57,115 +57,115 @@ shadow_opacity = 0.35
 shadow_blur = 10.0
 omni_range = 17.720331
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=698367858]
 environment = SubResource("Environment_annbh")
 
-[node name="Office" type="Node" parent="."]
+[node name="Office" type="Node" parent="." unique_id=799704250]
 
-[node name="OfficeWalls" parent="Office" instance=ExtResource("1_2uhvn")]
+[node name="OfficeWalls" parent="Office" unique_id=1333288695 instance=ExtResource("1_2uhvn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.79966825, -0.031151295, 0, 0.016144753)
 
-[node name="Desk" parent="Office" instance=ExtResource("2_ndvps")]
+[node name="Desk" parent="Office" unique_id=906856317 instance=ExtResource("2_ndvps")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, -0.72563076, 5.5778074)
 
-[node name="Router" parent="Office" instance=ExtResource("5_1bhon")]
+[node name="Router" parent="Office" unique_id=1837518873 instance=ExtResource("5_1bhon")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5618649, 2.9886117, 6.7151575)
 
-[node name="VendingMachine" parent="Office" instance=ExtResource("7_mvn8s")]
+[node name="VendingMachine" parent="Office" unique_id=1836040946 instance=ExtResource("7_mvn8s")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -7.957, 4.17, 0)
 
-[node name="Door" parent="Office" instance=ExtResource("11_i5a8x")]
+[node name="Door" parent="Office" unique_id=1972831601 instance=ExtResource("11_i5a8x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023903847, 4.292261, -8.776262)
 
-[node name="EthernetCable" parent="Office" instance=ExtResource("10_loplb")]
+[node name="EthernetCable" parent="Office" unique_id=633397063 instance=ExtResource("10_loplb")]
 transform = Transform3D(-0.5, 0, -2.2992191e-08, 0, 0.5, 0, 4.371139e-08, 0, -0.263, 3.574, 2.989, 7.676)
 visible = false
 
-[node name="Monitor" parent="Office" instance=ExtResource("10_hurcf")]
+[node name="Monitor" parent="Office" unique_id=2005213644 instance=ExtResource("10_hurcf")]
 transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 0, 4.98, 6.708)
 
-[node name="Clock" parent="Office" instance=ExtResource("12_plow2")]
+[node name="Clock" parent="Office" unique_id=1491057110 instance=ExtResource("12_plow2")]
 transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, -5.4037933, 8.227993, -8.378357)
 
-[node name="Animatronics" type="Node" parent="."]
+[node name="Animatronics" type="Node" parent="." unique_id=988307886]
 unique_name_in_owner = true
 
-[node name="Kir1lkata" type="Node" parent="Animatronics"]
+[node name="Kir1lkata" type="Node" parent="Animatronics" unique_id=561281526]
 script = ExtResource("11_r8eh5")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="Timer" type="Timer" parent="Animatronics/Kir1lkata"]
+[node name="Timer" type="Timer" parent="Animatronics/Kir1lkata" unique_id=437276948]
 wait_time = 16.0
 autostart = true
 
-[node name="Kir1lkataRunning" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata"]
+[node name="Kir1lkataRunning" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata" unique_id=1403211407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -75, 0, -10)
 stream = ExtResource("13_gkxo8")
 max_distance = 80.0
 
-[node name="Kir1lkataJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata"]
+[node name="Kir1lkataJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata" unique_id=1176505573]
 stream = ExtResource("14_udoo7")
 
-[node name="Kir1lkataRage" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata"]
+[node name="Kir1lkataRage" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata" unique_id=798416897]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81.62962, 0, 75.81858)
 stream = ExtResource("15_fur6u")
 max_distance = 150.0
 
-[node name="Kir1lkataSlam" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata"]
+[node name="Kir1lkataSlam" type="AudioStreamPlayer3D" parent="Animatronics/Kir1lkata" unique_id=1333009988]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7955074, -9.358082)
 stream = ExtResource("16_fur6u")
 
-[node name="Void" type="Node" parent="Animatronics"]
+[node name="Void" type="Node" parent="Animatronics" unique_id=1547961513]
 script = ExtResource("13_hurcf")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="Soletki" type="Node" parent="Animatronics"]
+[node name="Soletki" type="Node" parent="Animatronics" unique_id=775978728]
 script = ExtResource("18_7g1oc")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="AttackTimer" type="Timer" parent="Animatronics/Soletki"]
+[node name="AttackTimer" type="Timer" parent="Animatronics/Soletki" unique_id=541065884]
 wait_time = 4.0
 one_shot = true
 
-[node name="SoletkiKnocking" type="AudioStreamPlayer3D" parent="Animatronics/Soletki"]
+[node name="SoletkiKnocking" type="AudioStreamPlayer3D" parent="Animatronics/Soletki" unique_id=779741308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.439536, -9.373125)
 stream = ExtResource("19_ayv6d")
 
-[node name="SoletkiJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Soletki"]
+[node name="SoletkiJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Soletki" unique_id=1606983002]
 stream = ExtResource("14_udoo7")
 
-[node name="Martin" type="Node" parent="Animatronics"]
+[node name="Martin" type="Node" parent="Animatronics" unique_id=1294326440]
 script = ExtResource("20_kyc5m")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="AskTimer" type="Timer" parent="Animatronics/Martin"]
+[node name="AskTimer" type="Timer" parent="Animatronics/Martin" unique_id=324522168]
 wait_time = 15.0
 autostart = true
 
-[node name="AttackTimer" type="Timer" parent="Animatronics/Martin"]
+[node name="AttackTimer" type="Timer" parent="Animatronics/Martin" unique_id=1746978992]
 wait_time = 25.0
 one_shot = true
 
-[node name="MartinJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Martin"]
+[node name="MartinJumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Martin" unique_id=1091212424]
 stream = ExtResource("14_udoo7")
 
-[node name="Toniabv69" type="Node" parent="Animatronics"]
+[node name="Toniabv69" type="Node" parent="Animatronics" unique_id=999366738]
 script = ExtResource("21_kyc5m")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="SendResponseTimer" type="Timer" parent="Animatronics/Toniabv69"]
+[node name="SendResponseTimer" type="Timer" parent="Animatronics/Toniabv69" unique_id=1911164226]
 one_shot = true
 
-[node name="Toniabv69Jumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Toniabv69"]
+[node name="Toniabv69Jumpscare" type="AudioStreamPlayer3D" parent="Animatronics/Toniabv69" unique_id=1524489406]
 stream = ExtResource("14_udoo7")
 
-[node name="Faith" type="Node" parent="Animatronics"]
+[node name="Faith" type="Node" parent="Animatronics" unique_id=541004969]
 script = ExtResource("22_e4seg")
 metadata/_custom_type_script = "uid://dfdhmjn8yonjp"
 
-[node name="AudioPlayers" type="Node" parent="."]
+[node name="AudioPlayers" type="Node" parent="." unique_id=1110235096]
 
-[node name="AmbiencePlayer" type="AudioStreamPlayer" parent="AudioPlayers"]
+[node name="AmbiencePlayer" type="AudioStreamPlayer" parent="AudioPlayers" unique_id=2014912871]
 stream = ExtResource("12_r8eh5")
 volume_db = -40.0
 autoplay = true

@@ -1,11 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://cvbserxxvtsxp"]
+[gd_scene format=3 uid="uid://cvbserxxvtsxp"]
 
 [ext_resource type="Script" uid="uid://bqv4schk8vuvh" path="res://Scripts/night_start.gd" id="1_7s7k0"]
 
-[node name="NightStart" type="Node2D"]
+[node name="NightStart" type="Node2D" unique_id=2049125113]
 script = ExtResource("1_7s7k0")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=445765931]
 z_index = -4
 offset_left = -223.0
 offset_top = -8.0
@@ -13,7 +13,7 @@ offset_right = 2464.0
 offset_bottom = 1522.0
 color = Color(0, 0, 0, 1)
 
-[node name="NightLabel" type="Label" parent="."]
+[node name="NightLabel" type="Label" parent="." unique_id=1655994783]
 offset_left = 535.0
 offset_top = 440.0
 offset_right = 1385.0
@@ -21,14 +21,14 @@ offset_bottom = 640.0
 theme_override_font_sizes/font_size = 50
 horizontal_alignment = 1
 
-[node name="TipLabel" type="Label" parent="."]
+[node name="TipLabel" type="Label" parent="." unique_id=1012190511]
 offset_top = 952.0
 offset_right = 1920.0
 offset_bottom = 1050.0
 theme_override_font_sizes/font_size = 26
 horizontal_alignment = 1
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=878222814]
 wait_time = 5.0
 one_shot = true
 autostart = true

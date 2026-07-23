@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bb5qsgv8qg1rd"]
+[gd_scene format=3 uid="uid://bb5qsgv8qg1rd"]
 
 [ext_resource type="Script" uid="uid://cpko8sijrb1fx" path="res://Scripts/custom_night_menu.gd" id="1_k158q"]
 [ext_resource type="PackedScene" uid="uid://dyuwtletm3kgl" path="res://Scenes/Menus/cn_character_icon.tscn" id="2_vo62c"]
@@ -9,10 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://di4utjoqyph71" path="res://Assets/Textures/Icons/toniabv69_icon.png" id="7_4bekb"]
 [ext_resource type="Texture2D" uid="uid://c65qbevtri4g5" path="res://Assets/Textures/Icons/faith_icon.png" id="8_l4ocs"]
 
-[node name="CustomNightMenu" type="Node2D"]
+[node name="CustomNightMenu" type="Node2D" unique_id=244428159]
 script = ExtResource("1_k158q")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1218267915]
 z_index = -4
 offset_left = -223.0
 offset_top = -8.0
@@ -20,11 +20,11 @@ offset_right = 2464.0
 offset_bottom = 1522.0
 color = Color(0, 0, 0, 1)
 
-[node name="Characters" type="Control" parent="."]
+[node name="Characters" type="Control" parent="." unique_id=1388119434]
 layout_mode = 3
 anchors_preset = 0
 
-[node name="GridContainer" type="GridContainer" parent="Characters"]
+[node name="GridContainer" type="GridContainer" parent="Characters" unique_id=1540055822]
 layout_mode = 0
 offset_left = 66.0
 offset_top = 58.0
@@ -34,31 +34,31 @@ theme_override_constants/h_separation = 280
 theme_override_constants/v_separation = 300
 columns = 5
 
-[node name="Soletki" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Soletki" parent="Characters/GridContainer" unique_id=123492687 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("3_325s1")
 
-[node name="Kir1lkata" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Kir1lkata" parent="Characters/GridContainer" unique_id=450283678 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("3_j2ops")
 
-[node name="Void" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Void" parent="Characters/GridContainer" unique_id=1818640480 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("4_as5us")
 
-[node name="Martin" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Martin" parent="Characters/GridContainer" unique_id=438582335 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("6_t8l8j")
 
-[node name="Toniabv69" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Toniabv69" parent="Characters/GridContainer" unique_id=1333947869 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("7_4bekb")
 
-[node name="Faith" parent="Characters/GridContainer" instance=ExtResource("2_vo62c")]
+[node name="Faith" parent="Characters/GridContainer" unique_id=1005485532 instance=ExtResource("2_vo62c")]
 layout_mode = 2
 sprite = ExtResource("8_l4ocs")
 
-[node name="SetAll20Button" type="Button" parent="."]
+[node name="SetAll20Button" type="Button" parent="." unique_id=893019717]
 offset_left = 1490.0
 offset_top = 193.0
 offset_right = 1859.0
@@ -66,7 +66,7 @@ offset_bottom = 312.0
 theme_override_font_sizes/font_size = 50
 text = "Set All 20"
 
-[node name="SetAll0Button" type="Button" parent="."]
+[node name="SetAll0Button" type="Button" parent="." unique_id=1620184640]
 offset_left = 1490.0
 offset_top = 40.0
 offset_right = 1859.0
@@ -74,7 +74,7 @@ offset_bottom = 159.0
 theme_override_font_sizes/font_size = 50
 text = "Set All 0"
 
-[node name="HardModeCheckbox" type="CheckBox" parent="."]
+[node name="HardModeCheckbox" type="CheckBox" parent="." unique_id=1577171732]
 offset_left = 1499.0
 offset_top = 346.0
 offset_right = 1689.0
@@ -83,7 +83,7 @@ scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 26
 text = "Hard Mode"
 
-[node name="StartButton" type="Button" parent="."]
+[node name="StartButton" type="Button" parent="." unique_id=1316253042]
 offset_left = 1490.0
 offset_top = 842.0
 offset_right = 1859.0

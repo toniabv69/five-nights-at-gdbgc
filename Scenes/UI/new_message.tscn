@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cpyngji5xu0ad"]
+[gd_scene format=3 uid="uid://cpyngji5xu0ad"]
 
 [ext_resource type="Script" uid="uid://8nbe8xp0bckl" path="res://Scripts/UI/message.gd" id="1_k4x3e"]
 [ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="2_w4fy3"]
@@ -6,7 +6,7 @@
 
 [sub_resource type="SphereMesh" id="SphereMesh_mjkqt"]
 
-[node name="NewMessage" type="Control"]
+[node name="NewMessage" type="Control" unique_id=1093604013]
 custom_minimum_size = Vector2(0, 81)
 layout_mode = 3
 anchors_preset = 0
@@ -15,55 +15,55 @@ offset_bottom = 85.0
 mouse_filter = 2
 script = ExtResource("1_k4x3e")
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1642479143]
 layout_mode = 0
 offset_right = 1517.0
 offset_bottom = 85.0
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=753354522]
 layout_mode = 2
 theme_override_constants/margin_top = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer" unique_id=353043974]
 layout_mode = 2
 theme_override_constants/separation = 100
 
-[node name="Control" type="Control" parent="PanelContainer/MarginContainer/HBoxContainer"]
+[node name="Control" type="Control" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=489641510]
 layout_mode = 2
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control"]
+[node name="MeshInstance2D" type="MeshInstance2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control" unique_id=1853236026]
 clip_children = 2
 position = Vector2(45.99997, 38)
 scale = Vector2(60, 60)
 mesh = SubResource("SphereMesh_mjkqt")
 
-[node name="Image" type="Sprite2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control/MeshInstance2D"]
+[node name="Image" type="Sprite2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control/MeshInstance2D" unique_id=845522994]
 position = Vector2(0.012499982, -6.519258e-08)
 scale = Vector2(0.011, 0.011)
 texture = ExtResource("2_w4fy3")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1663879856]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=124367372]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="NameLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="NameLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=381009170]
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "toniabv69"
 vertical_alignment = 1
 
-[node name="TimeLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="TimeLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=995072427]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "3:23 AM"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MessageOptions" parent="." instance=ExtResource("3_k4x3e")]
+[node name="MessageOptions" parent="." unique_id=600188115 instance=ExtResource("3_k4x3e")]
 visible = false
 layout_mode = 1
 offset_left = 450.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://dmqnuj8a60ys7"]
+[gd_scene format=3 uid="uid://dmqnuj8a60ys7"]
 
 [ext_resource type="Script" uid="uid://drcyxq4eberrj" path="res://Scripts/UI/ui.gd" id="1_jxero"]
 [ext_resource type="Texture2D" uid="uid://b85vfwid4rkm6" path="res://Assets/Textures/Icons/kir1lkata_icon.png" id="2_qdvrb"]
@@ -16,17 +16,17 @@ font_size = 24
 [sub_resource type="LabelSettings" id="LabelSettings_qdvrb"]
 font_size = 20
 
-[node name="PlayerUI" type="CanvasLayer"]
+[node name="PlayerUI" type="CanvasLayer" unique_id=963534069]
 script = ExtResource("1_jxero")
 
-[node name="HardModeTint" type="ColorRect" parent="."]
+[node name="HardModeTint" type="ColorRect" parent="." unique_id=1401150705]
 visible = false
 offset_right = 1920.0
 offset_bottom = 1080.0
 mouse_filter = 2
 color = Color(0.8509804, 0, 0, 0.11764706)
 
-[node name="NightLabel" type="Label" parent="."]
+[node name="NightLabel" type="Label" parent="." unique_id=1633123014]
 offset_left = 1826.0
 offset_top = 7.0
 offset_right = 1909.0
@@ -34,7 +34,7 @@ offset_bottom = 48.0
 text = "Night 1"
 label_settings = SubResource("LabelSettings_wviqb")
 
-[node name="TimeLabel" type="Label" parent="."]
+[node name="TimeLabel" type="Label" parent="." unique_id=321538838]
 offset_left = 1822.0
 offset_top = 42.0
 offset_right = 1904.0
@@ -43,7 +43,7 @@ text = "12 AM"
 label_settings = SubResource("LabelSettings_jxero")
 horizontal_alignment = 2
 
-[node name="MinutesLabel" type="Label" parent="."]
+[node name="MinutesLabel" type="Label" parent="." unique_id=1438218905]
 offset_left = 1833.0
 offset_top = 74.0
 offset_right = 1855.0
@@ -52,7 +52,7 @@ text = "0:"
 label_settings = SubResource("LabelSettings_qdvrb")
 horizontal_alignment = 2
 
-[node name="SecondsLabel" type="Label" parent="."]
+[node name="SecondsLabel" type="Label" parent="." unique_id=1496125712]
 offset_left = 1858.0
 offset_top = 74.0
 offset_right = 1887.0
@@ -61,7 +61,7 @@ text = "00."
 label_settings = SubResource("LabelSettings_qdvrb")
 horizontal_alignment = 2
 
-[node name="TenthsLabel" type="Label" parent="."]
+[node name="TenthsLabel" type="Label" parent="." unique_id=2095094192]
 offset_left = 1878.0
 offset_top = 74.0
 offset_right = 1900.0
@@ -70,47 +70,47 @@ text = "0"
 label_settings = SubResource("LabelSettings_qdvrb")
 horizontal_alignment = 2
 
-[node name="Jumpscares" type="Control" parent="."]
+[node name="Jumpscares" type="Control" parent="." unique_id=423318572]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Kir1lkata" type="Sprite2D" parent="Jumpscares"]
+[node name="Kir1lkata" type="Sprite2D" parent="Jumpscares" unique_id=1544883577]
 visible = false
 position = Vector2(959, 552.99994)
 rotation = -0.0798657
 scale = Vector2(9, 9)
 texture = ExtResource("2_qdvrb")
 
-[node name="Soletki" type="Sprite2D" parent="Jumpscares"]
+[node name="Soletki" type="Sprite2D" parent="Jumpscares" unique_id=1177970976]
 visible = false
 position = Vector2(959, 544)
 rotation = 0.061556846
 scale = Vector2(9, 9)
 texture = ExtResource("3_nf4gj")
 
-[node name="Martin" type="Sprite2D" parent="Jumpscares"]
+[node name="Martin" type="Sprite2D" parent="Jumpscares" unique_id=705060178]
 visible = false
 position = Vector2(959, 552.99994)
 rotation = 0.0418879
 scale = Vector2(9, 9)
 texture = ExtResource("4_alcrr")
 
-[node name="Toniabv69" type="Sprite2D" parent="Jumpscares"]
+[node name="Toniabv69" type="Sprite2D" parent="Jumpscares" unique_id=515310172]
 visible = false
 position = Vector2(959, 552.99994)
 rotation = 0.0418879
 scale = Vector2(9, 9)
 texture = ExtResource("5_1c2ca")
 
-[node name="Animatronics" type="Control" parent="."]
+[node name="Animatronics" type="Control" parent="." unique_id=938266688]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Soletki" type="TextureButton" parent="Animatronics"]
+[node name="Soletki" type="TextureButton" parent="Animatronics" unique_id=2142238647]
 visible = false
 layout_mode = 0
 offset_left = 1362.0
