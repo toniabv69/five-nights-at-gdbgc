@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dm1h2x36rhyna"]
+
+[ext_resource type="Script" uid="uid://n85vn5t4bddg" path="res://Scripts/UI/message_reply.gd" id="1_e28pw"]
+[ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="2_a3u7m"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_paw4n"]
+
+[node name="MessageReply" type="Control" unique_id=2033463226]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e28pw")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=352886020]
+layout_mode = 0
+offset_right = 1142.0
+offset_bottom = 50.0
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=840182066]
+layout_mode = 2
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer" unique_id=2011084316]
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="Control" type="Control" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1230707112]
+layout_mode = 2
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control" unique_id=321846038]
+clip_children = 2
+position = Vector2(46, 20)
+scale = Vector2(30, 30)
+mesh = SubResource("SphereMesh_paw4n")
+
+[node name="Image" type="Sprite2D" parent="PanelContainer/MarginContainer/HBoxContainer/Control/MeshInstance2D" unique_id=632302425]
+position = Vector2(-1.8626451e-08, 1.1175871e-08)
+scale = Vector2(0.011, 0.011)
+texture = ExtResource("2_a3u7m")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1401274007]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1561736775]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NameLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1499832576]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "toniabv69"
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1247343595]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "3:23 AM"
+horizontal_alignment = 1
+vertical_alignment = 1

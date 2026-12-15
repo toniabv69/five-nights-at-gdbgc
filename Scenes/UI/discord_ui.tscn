@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cmjnqj8o31q3a" path="res://Scenes/UI/direct_message_user.tscn" id="1_5owgn"]
 [ext_resource type="Script" uid="uid://bwcbsvbaxp4kh" path="res://Scripts/UI/discord_ui.gd" id="1_oc8fv"]
+[ext_resource type="PackedScene" uid="uid://bn8givlv46dyd" path="res://Scenes/UI/message_options.tscn" id="2_6gab4"]
 [ext_resource type="Texture2D" uid="uid://djpe6uw6fffk2" path="res://Assets/Textures/ProfilePictures/martin_profile_picture.png" id="2_apvxx"]
 [ext_resource type="Texture2D" uid="uid://toljtxufdw1n" path="res://Assets/Textures/ProfilePictures/toniabv69_profile_picture.png" id="3_0ifol"]
 [ext_resource type="PackedScene" uid="uid://bycp72n00mber" path="res://Scenes/UI/messages_box.tscn" id="3_1vobr"]
@@ -125,6 +126,14 @@ offset_bottom = 87.0
 theme_override_font_sizes/font_size = 30
 text = "name"
 vertical_alignment = 1
+
+[node name="MessageOptions" parent="." unique_id=82791757 instance=ExtResource("2_6gab4")]
+visible = false
+offset_left = -586.5
+offset_top = 590.5
+offset_right = -981.5
+offset_bottom = 489.5
+mouse_filter = 1
 
 [connection signal="pressed" from="DirectMessagesButton" to="." method="_on_direct_messages_button_pressed"]
 [connection signal="pressed" from="ServerMessagesButton" to="." method="_on_server_messages_button_pressed"]
